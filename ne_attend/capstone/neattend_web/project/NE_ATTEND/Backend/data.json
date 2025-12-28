@@ -1,0 +1,171 @@
+{
+  "users": [
+    {
+      "id": "1758686173512lhiv55s93",
+      "firstName": "ANGELO",
+      "lastName": "REYCHIE ALEJO",
+      "email": "angelo@example.com",
+      "role": "student",
+      "createdAt": "2025-09-24T03:56:13.512Z"
+    },
+    {
+      "id": "1758687524208vlgjuikeo",
+      "firstName": "JOVAN",
+      "lastName": "LABITAD",
+      "email": "jovan@example.com",
+      "role": "student",
+      "createdAt": "2025-09-24T04:18:44.208Z"
+    },
+    {
+      "id": "1758695488487v84cekpr2",
+      "firstName": "AMBOR",
+      "lastName": "NASROLLAH A.",
+      "email": "ambor@example.com",
+      "role": "student",
+      "createdAt": "2025-09-24T06:31:28.487Z"
+    }
+  ],
+  "groups": [],
+  "sessions": [
+    {
+      "id": "1758686173507",
+      "meetCode": "suh-ntny-qsa",
+      "sessionDate": null,
+      "startTime": "11:44:15",
+      "endTime": "11:56:13",
+      "createdAt": "2025-09-24T03:56:13.512Z"
+    },
+    {
+      "id": "1758687524208",
+      "meetCode": "suh-ntny-qsa",
+      "sessionDate": null,
+      "startTime": "12:13:23",
+      "endTime": "12:18:44",
+      "createdAt": "2025-09-24T04:18:44.208Z"
+    },
+    {
+      "id": "1758695488487",
+      "meetCode": "suh-ntny-qsa",
+      "sessionDate": null,
+      "startTime": "14:30:39",
+      "endTime": "14:31:28",
+      "createdAt": "2025-09-24T06:31:28.487Z"
+    },
+    {
+      "id": "1758701358157",
+      "meetCode": "suh-ntny-qsa",
+      "sessionDate": null,
+      "startTime": "16:8:31",
+      "endTime": "16:9:18",
+      "createdAt": "2025-09-24T08:09:18.162Z"
+    },
+    {
+      "id": "1758703143827",
+      "meetCode": "suh-ntny-qsa",
+      "sessionDate": null,
+      "startTime": "16:26:1",
+      "endTime": "16:39:3",
+      "createdAt": "2025-09-24T08:39:03.842Z"
+    },
+    {
+      "id": "1758708841159",
+      "meetCode": "suh-ntny-qsa",
+      "sessionDate": null,
+      "startTime": "18:13:24",
+      "endTime": "18:14:1",
+      "createdAt": "2025-09-24T10:14:01.164Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "1758686173512mfwvfljvo",
+      "sessionId": "1758686173507",
+      "userId": "1758686173512lhiv55s93",
+      "joinTime": "11:44:15",
+      "leaveTime": "11:56:12",
+      "duration": 718,
+      "status": "present",
+      "createdAt": "2025-09-24T03:56:13.512Z"
+    },
+    {
+      "id": "1758687524208icbyp5tvq",
+      "sessionId": "1758687524208",
+      "userId": "1758686173512lhiv55s93",
+      "joinTime": "12:13:23",
+      "leaveTime": "12:18:43",
+      "duration": 321,
+      "status": "present",
+      "createdAt": "2025-09-24T04:18:44.208Z"
+    },
+    {
+      "id": "17586875242084rvxayepk",
+      "sessionId": "1758687524208",
+      "userId": "1758687524208vlgjuikeo",
+      "joinTime": "12:13:23",
+      "leaveTime": "12:15:7",
+      "duration": 97,
+      "status": "present",
+      "createdAt": "2025-09-24T04:18:44.208Z"
+    },
+    {
+      "id": "1758695488487c37zch8r5",
+      "sessionId": "1758695488487",
+      "userId": "1758686173512lhiv55s93",
+      "joinTime": "14:30:39",
+      "leaveTime": "14:31:27",
+      "duration": 49,
+      "status": "present",
+      "createdAt": "2025-09-24T06:31:28.487Z"
+    },
+    {
+      "id": "1758695488487me6g8bplw",
+      "sessionId": "1758695488487",
+      "userId": "1758695488487v84cekpr2",
+      "joinTime": "14:30:47",
+      "leaveTime": "14:31:25",
+      "duration": 39,
+      "status": "present",
+      "createdAt": "2025-09-24T06:31:28.487Z"
+    },
+    {
+      "id": "1758701358162amyv04bn2",
+      "sessionId": "1758701358157",
+      "userId": "1758686173512lhiv55s93",
+      "joinTime": "16:8:31",
+      "leaveTime": "16:9:17",
+      "duration": 47,
+      "status": "present",
+      "createdAt": "2025-09-24T08:09:18.162Z"
+    },
+    {
+      "id": "1758701358162t16ud4giw",
+      "sessionId": "1758701358157",
+      "userId": "1758695488487v84cekpr2",
+      "joinTime": "16:8:31",
+      "leaveTime": "16:9:17",
+      "duration": 47,
+      "status": "present",
+      "createdAt": "2025-09-24T08:09:18.162Z"
+    },
+    {
+      "id": "1758703143842w7h5sqkg6",
+      "sessionId": "1758703143827",
+      "userId": "1758686173512lhiv55s93",
+      "joinTime": "16:26:1",
+      "leaveTime": "16:39:2",
+      "duration": 782,
+      "status": "present",
+      "createdAt": "2025-09-24T08:39:03.842Z"
+    },
+    {
+      "id": "17587088411642omh786uu",
+      "sessionId": "1758708841159",
+      "userId": "1758686173512lhiv55s93",
+      "joinTime": "18:13:24",
+      "leaveTime": "18:14:0",
+      "duration": 37,
+      "status": "present",
+      "createdAt": "2025-09-24T10:14:01.164Z"
+    }
+  ]
+}
